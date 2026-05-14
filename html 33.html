@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блочные и линейные элементы</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 200px;
+        }
+
+        /* Задание 1 */
+        h1 {
+            background-color: lightblue;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            background-color: lightyellow;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        div {
+            background-color: lightgray;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        img {
+            background-color: lightgray;
+            width: 150px;
+            height: 100px;
+        }
+
+        /* Задание 2 */
+        .img-block {
+            display: block;
+            margin-top: 30px;
+        }
+
+        .p-inline {
+            display: inline;
+            background-color: pink;
+        }
+
+        /* Задание 3 */
+        .container {
+            display: block;
+            border: 10px solid black;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .container p,
+        .container img,
+        .container a {
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Задание 1 -->
+    <h1>Заголовок H1 (блочный)</h1>
+
+    <p>Это абзац P (блочный элемент).</p>
+
+    <div>Это DIV (блочный контейнер).</div>
+
+    <img src="https://tengrinews.kz/userdata/news/2016/news_295923/thumb_b/photo_186497.jpg.webp" alt="Картинка">
+
+    <hr>
+
+    <!-- Задание 2 -->
+    <h2>Задание 2: Преобразование элементов</h2>
+
+    <p class="p-inline">Этот абзац стал inline.</p>
+    <p class="p-inline">Еще один inline абзац.</p>
+
+    <img class="img-block" src="https://tengrinews.kz/userdata/news/2016/news_295923/thumb_b/photo_186497.jpg.webp" alt="Блочная картинка">
+
+    <hr>
+
+    <!-- Задание 3 -->
+    <h2>Задание 3: Работа с вложенными элементами</h2>
+
+    <div class="container">
+        <p>Абзац внутри контейнера</p>
+        <img src="https://tengrinews.kz/userdata/news/2016/news_295923/thumb_b/photo_186497.jpg.webp" alt="Изображение">
+        <a href="https://example.com">Это ссылка</a>
+    </div>
+
+</body>
+</html>
